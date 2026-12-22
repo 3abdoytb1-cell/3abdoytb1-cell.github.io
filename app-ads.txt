@@ -1,0 +1,2 @@
+# Replace this line with the exact app-ads.txt line from your AppLovin MAX dashboard
+# (Account > app-ads.txt) once your official store listing is live.
